@@ -1,0 +1,6 @@
+Dec  7 08:09:15 myserver sshd[1040]: Accepted publickey for dewa from 192.168.1.10 port 51234 ssh2: RSA SHA256:abc
+Dec  7 08:09:16 myserver sshd[1040]: pam_unix(sshd:session): session opened for user dewa by (uid=0)
+Dec  7 08:12:01 myserver sshd[1050]: Failed password for dewa from 192.168.1.10 port 51240 ssh2
+Dec  7 08:12:09 myserver sshd[1051]: Accepted password for dewa from 192.168.1.10 port 51244 ssh2
+Dec  7 09:30:44 myserver sshd[1100]: Accepted publickey for admin from 192.168.1.20 port 60100 ssh2: ED25519 SHA256:def
+Dec  7 10:02:31 myserver sshd[1110]: Connection closed by 192.168.1.20 port 60108 [preauth]

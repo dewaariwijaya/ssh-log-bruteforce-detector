@@ -1,0 +1,23 @@
+Dec  7 08:01:12 myserver sshd[1011]: Failed password for root from 203.0.113.7 port 52110 ssh2
+Dec  7 08:01:14 myserver sshd[1012]: Failed password for root from 203.0.113.7 port 52114 ssh2
+Dec  7 08:01:17 myserver sshd[1013]: Failed password for invalid user admin from 203.0.113.7 port 52118 ssh2
+Dec  7 08:01:19 myserver sshd[1014]: Failed password for invalid user test from 203.0.113.7 port 52122 ssh2
+Dec  7 08:01:22 myserver sshd[1015]: Failed password for invalid user ubuntu from 203.0.113.7 port 52126 ssh2
+Dec  7 08:01:25 myserver sshd[1016]: Failed password for root from 203.0.113.7 port 52130 ssh2
+Dec  7 08:01:28 myserver sshd[1017]: Failed password for invalid user deploy from 203.0.113.7 port 52134 ssh2
+Dec  7 08:01:31 myserver sshd[1018]: Failed password for invalid user guest from 203.0.113.7 port 52138 ssh2
+Dec  7 08:01:33 myserver sshd[1019]: Failed password for root from 203.0.113.7 port 52142 ssh2
+Dec  7 08:01:36 myserver sshd[1020]: Failed password for invalid user oracle from 203.0.113.7 port 52146 ssh2
+Dec  7 08:01:39 myserver sshd[1021]: Failed password for invalid user postgres from 203.0.113.7 port 52150 ssh2
+Dec  7 08:01:42 myserver sshd[1022]: Failed password for root from 203.0.113.7 port 52154 ssh2
+Dec  7 08:02:05 myserver sshd[1030]: Invalid user admin from 198.51.100.23 port 40210
+Dec  7 08:02:40 myserver sshd[1031]: Failed password for invalid user admin from 198.51.100.23 port 40214 ssh2
+Dec  7 08:04:11 myserver sshd[1032]: Invalid user test from 198.51.100.23 port 40218
+Dec  7 08:04:44 myserver sshd[1033]: Failed password for invalid user test from 198.51.100.23 port 40222 ssh2
+Dec  7 08:06:02 myserver sshd[1034]: Invalid user backup from 198.51.100.23 port 40226
+Dec  7 08:06:37 myserver sshd[1035]: Failed password for invalid user backup from 198.51.100.23 port 40230 ssh2
+Dec  7 08:09:15 myserver sshd[1040]: Accepted publickey for dewa from 192.168.1.10 port 51234 ssh2: RSA SHA256:abc
+Dec  7 08:09:16 myserver sshd[1040]: pam_unix(sshd:session): session opened for user dewa by (uid=0)
+Dec  7 08:12:01 myserver sshd[1050]: Failed password for dewa from 192.168.1.10 port 51240 ssh2
+Dec  7 08:12:09 myserver sshd[1051]: Accepted password for dewa from 192.168.1.10 port 51244 ssh2
+Dec  7 08:20:00 myserver sshd[1060]: Connection closed by 203.0.113.7 port 52160 [preauth]
